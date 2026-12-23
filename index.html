@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>Portofolio | Aulia Faza Darmawan</title>
+    <meta name="description" content="Portofolio Aulia Faza Darmawan, Data Analyst: pengalaman, proyek dan studi kasus, keahlian, pendidikan, dan sertifikasi.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="hdr"></div>
+
+    <main id="main">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="top">
+            <svg id="art" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+            <div class="wrap hero-in">
+                <div>
+                    <p class="hi" data-i18n="hi"></p>
+                    <h1 id="name"></h1>
+                    <p class="role" id="role"></p>
+                    <p class="sum" id="sum"></p>
+                    <div class="cta">
+                        <a class="btn fill" href="#proyek" data-i18n="viewProjects"></a>
+                        <a class="btn ghost" href="#kontak" data-i18n="contactMe"></a>
+                    </div>
+                    <p class="based" data-i18n="based"></p>
+                </div>
+                <aside class="frame" id="frame" aria-label="Foto profil"></aside>
+            </div>
+        </section>
+
+        <!-- ===== PENGALAMAN ===== -->
+        <section class="sec" id="pengalaman">
+            <div class="wrap">
+                <p class="eb"><i>01</i><span data-i18n="eb_exp"></span></p>
+                <h2 data-i18n="h_exp"></h2>
+                <div id="exp"></div>
+            </div>
+        </section>
+
+        <!-- ===== PROYEK ===== -->
+        <section class="sec alt" id="proyek">
+            <div class="wrap">
+                <p class="eb"><i>02</i><span data-i18n="eb_proj"></span></p>
+                <h2 data-i18n="h_proj"></h2>
+                <div class="toolbar"><div class="chips" id="chips" role="group"></div><span class="count" id="count"></span></div>
+                <div class="cards" id="cards"></div>
+            </div>
+        </section>
+
+        <!-- ===== KEAHLIAN ===== -->
+        <section class="sec" id="keahlian">
+            <div class="wrap">
+                <p class="eb"><i>03</i><span data-i18n="eb_skills"></span></p>
+                <h2 data-i18n="h_skills"></h2>
+                <div class="skills" id="skills"></div>
+            </div>
+        </section>
+
+        <!-- ===== PENDIDIKAN DAN SERTIFIKASI ===== -->
+        <section class="sec alt" id="pendidikan">
+            <div class="wrap">
+                <p class="eb"><i>04</i><span data-i18n="eb_edu"></span></p>
+                <h2 data-i18n="h_edu"></h2>
+                <div class="pair">
+                    <div><h3 data-i18n="h_eduSub"></h3><div id="edu"></div></div>
+                    <div><h3 data-i18n="h_cert"></h3><div id="cert"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== KONTAK ===== -->
+        <section class="sec contact" id="kontak">
+            <div class="wrap">
+                <p class="eb"><i>05</i><span data-i18n="eb_contact"></span></p>
+                <h2 data-i18n="h_contact"></h2>
+                <p data-i18n="contactLine"></p>
+                <div class="links" id="links"></div>
+                <span id="cf" role="status"></span>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="ftr"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/data-en.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
