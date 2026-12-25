@@ -75,9 +75,7 @@ function renderEdu() {
 
 function renderContact() {
   const X = getD();
-  $("#links").innerHTML = X.contact.map(([l, v, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener"><small>${esc(l)}</small>${esc(v)}</a>`).join("") + `<button type="button" id="copy" class="cp">${esc(t("copy"))}</button>`;
-  $("#copy").onclick = async () => { try { await navigator.clipboard.writeText(X.contact[0][1]); $("#cf").textContent = t("copied"); } catch (e) { $("#cf").textContent = X.contact[0][1]; } };
-  $("#cf").textContent = "";
+  $("#links").innerHTML = X.contact.map(([l, v, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener"><small>${esc(l)}</small><span>${esc(v)}</span></a>`).join("");
 }
 
 function renderAll() {
