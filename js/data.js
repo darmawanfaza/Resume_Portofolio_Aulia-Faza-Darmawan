@@ -140,5 +140,5 @@ const D = {
              { h: "Fitur", ul: ["Sapaan dinamis berdasarkan waktu, lengkap dengan jam dan tanggal.","Focus Timer (Pomodoro) 25 menit dengan tombol mulai, berhenti, dan atur ulang, dan durasi yang dapat diubah.","Daftar tugas: tambah, ubah, tandai selesai, dan hapus, dengan pencegahan tugas ganda dan pengurutan (sorting).","Quick Links: tombol pintasan ke situs favorit yang dapat diatur sendiri."] },
              { h: "Penyimpanan data", p: ["Seluruh data tersimpan secara lokal di Local Storage browser, sehingga ringan, responsif, dan langsung siap digunakan di berbagai peramban."] }], gallery: [] }
   ],
-  contact: [["Email","darmawan.auliafaza@gmail.com","mailto:darmawan.auliafaza@gmail.com"],["LinkedIn","linkedin.com/in/aulia-faza-darmawan","https://www.linkedin.com/in/aulia-faza-darmawan/"],["GitHub","github.com/darmawanfaza","https://github.com/darmawanfaza"]]
+  contact: [["Email","darmawan.auliafaza@gmail.com","mailto:darmawan.auliafaza@gmail.com"],["LinkedIn","linkedin.com/in/aulia-faza-darmawan","https://www.linkedin.com/in/aulia-faza-darmawan/"]]
 };
